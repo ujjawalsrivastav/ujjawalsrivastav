@@ -4,12 +4,21 @@
 
 I work with AWS storage services at scale — helping customers architect, optimize, and troubleshoot cloud storage solutions. I specialize in Amazon S3, EFS, FSx, DataSync, AWS Backup, and Storage Gateway.
 
+## 🚀 Featured Projects
+
+### [RAG Chatbot using Amazon Bedrock](https://github.com/ujjawalsrivastav/rag-chatbot-bedrock)
+A Retrieval-Augmented Generation chatbot that grounds responses in your documentation using Bedrock Knowledge Bases, OpenSearch Serverless, and Claude Haiku 4.5. Deployed as a Slack bot with Lambda + API Gateway.
+
+### [S3 Tables Iceberg REST Spec Bug](https://github.com/awslabs/s3-tables-catalog/issues/62)
+Discovered and reported a spec conformance issue in the S3 Tables Iceberg REST endpoint — pagination response field uses `nextPageToken` instead of the spec-defined `next-page-token`. Reproduced with live testing and filed with full evidence.
+
 ## 🔧 What I Do
 
-- Design and troubleshoot storage architectures for enterprise customers
-- Identify and report service-level bugs (e.g., [S3 Tables Iceberg REST spec conformance](https://github.com/awslabs/s3-tables-catalog/issues/62))
-- Deliver technical workshops on data migration, cost optimization, and storage best practices
+- Architect storage solutions for enterprise customers (petabyte-scale migrations, cost optimization)
+- Identify and report service-level bugs through hands-on testing
+- Deliver technical workshops on data migration, storage optimization, and AI/ML
 - Support AWS peak events (Prime Day, Black Friday/Cyber Monday, Super Bowl)
+- Build internal tools and automation (RAG chatbots, runbook automation)
 
 ## 🏅 Certifications
 
@@ -19,9 +28,10 @@ I work with AWS storage services at scale — helping customers architect, optim
 
 ## 🛠️ Tech Stack
 
-- **Cloud**: AWS (S3, EFS, FSx, DataSync, Backup, Storage Gateway, S3 Tables), GCP
+- **Cloud**: AWS (S3, EFS, FSx, DataSync, Backup, Storage Gateway, S3 Tables, S3 Files), GCP
+- **AI/ML**: Amazon Bedrock, RAG, OpenSearch vector search, LangChain
 - **Languages**: Python, Go, C++
-- **Areas**: Distributed storage, data migration, cost optimization, Iceberg/analytics
+- **Areas**: Distributed storage, data migration, cost optimization, Iceberg/analytics, serverless
 
 ## 📫 Connect
 
